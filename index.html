@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <title>JUEGITOS</title>
+    <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro&display=swap" rel="stylesheet" />
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Source Code Pro', monospace;
+            color: #00aaff;
+            background-image: url('https://cdna.artstation.com/p/assets/images/images/049/456/834/original/moises-dimas-night-of-falling-stars-hd-2-wallpaper.gif?1652540104');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            position: relative;
+            min-height: 100vh;
+        }
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: rgba(0, 0, 0, 0.6);
+            z-index: 0;
+        }
+        main {
+            position: relative;
+            z-index: 1;
+            padding: 20px;
+            text-align: center;
+        }
+        h1 {
+            font-size: 60px;
+            margin-bottom: 40px;
+        }
+        img {
+            width: 100px;
+            cursor: pointer;
+            transition: transform 0.2s ease;
+        }
+        img:hover {
+            transform: scale(1.1);
+        }
+        a {
+            display: inline-block;
+            margin-top: 20px;
+            text-decoration: none;
+            color: #00aaff;
+            font-weight: bold;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <h1>HOLA</h1>
+        <section>
+            <p>Página simple para exponer mis JUEGITOS</p>
+            <a href="https://perrosancheeee.github.io/Tetrisjuegito.github.io" target="_blank" rel="noopener noreferrer">
+                <img src="https://cdn-icons-png.freepik.com/512/8516/8516630.png" alt="Ir al Juego" />
+                <br />
+                Ir al juego
+            </a>
+        </section>
+    </main>
+</body>
+</html>
